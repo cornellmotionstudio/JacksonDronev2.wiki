@@ -11,7 +11,7 @@ This Wiki page will be the main gateway for folks to learn how its software, har
 
 (You might need to understand how the software works in order to test if the electrical assembly was correct.)
 
-1. [The Frame](https://github.com/MotionStudioCornell/JacksonDrone/wiki/The-Frame) The 3D Printable Frame (CAD, STL)
-2. [Electrical](https://github.com/MotionStudioCornell/JacksonDrone/wiki/Electrical) Electrical System / Parts / Connection
-3. [Software](https://github.com/MotionStudioCornell/JacksonDrone/wiki/Software) API / Demo Codes / System Design / and Examples
+1. [The Frame](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/The-Frame)The 3D Printable Frame (CAD, STL)
+2. [Electrical](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Electrical) Electrical System / Parts / Connection
+3. [Software](https://github.com/MotionStudioCornell/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
 
