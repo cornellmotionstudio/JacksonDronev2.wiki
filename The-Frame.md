@@ -26,7 +26,7 @@ __Step 1:__ Attach the guard extender (with the extruding piece sticking up & po
 
 
 <p align="center">
-<img width="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame01.jpg">
+<img width="400" height="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame01.jpg">
 </p>
 
 __Step 2:__ Attach the motor to the frame (with the wires pointing along the arm)
