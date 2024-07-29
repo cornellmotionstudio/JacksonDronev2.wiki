@@ -46,12 +46,10 @@ __Step 3:__ Screw in the guard extender and motor using the M3 x 10 (might be 12
 </p>
 
 <p align="center">
-<img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame05.jpg">
+<img width="200" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame05.jpg">
+<img width="200" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame06.jpg">
 </p>
 
-<p align="center">
-<img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame06.jpg">
-</p>
 
 __Step 4:__ Repeat step 1-3 for each motor
 
