@@ -26,23 +26,23 @@ __Step 1:__ Attach the guard extender (with the extruding piece sticking up & po
 
 
 <p align="center">
-<img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame01.jpg">
+<img width="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame01.jpg">
 </p>
 
 __Step 2:__ Attach the motor to the frame (with the wires pointing along the arm)
 
 <p align="center">
-<img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame02.jpg">
+<img width="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame02.jpg">
 </p>
 
 __Step 3:__ Screw in the guard extender and motor using the M3 x 10 (might be 12, the screws were mixed) hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
 
 <p align="center">
-<img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame03.jpg">
+<img width="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame03.jpg">
 </p>
 
 <p align="center">
-<img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame04.jpg">
+<img width="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/cornellmotionstudio/JacksonDronev2/blob/master/figs/frame04.jpg">
 </p>
 
 <p align="center">
