@@ -1,0 +1,1 @@
+Welcome to the JacksonDronev2 wiki! Based on the original [JacksonDrone wiki](https://github.com/cornellmotionstudio/JacksonDrone) and edited by the Summer Squad.
