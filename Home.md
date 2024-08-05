@@ -11,5 +11,5 @@ This Wiki page will be the main gateway for folks to learn how its software, har
 
 1. [The Frame](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/The-Frame)The 3D Printable Frame (CAD, STL)
 2. [Electrical](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Electrical) Electrical System / Parts / Connection
-3. [Software](https://github.com/MotionStudioCornell/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
+3. [Software](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
 
