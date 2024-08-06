@@ -115,8 +115,9 @@ Don't forget to do a [Connection Check](https://www.expresslrs.org/quick-start/b
 ## Program RadioMaster pocket to control drone
 
 ### Step 1: Install the Raspberry Pi Pico environment
-* See 
-
+* Follow this [guide](https://vanhunteradams.com/Pico/Setup/PicoSetupMac.html) step-by-step 
+> [!WARNING]   
+> When you get to **step 2** of installing the toolchain, 
 # "Mother Board" Development and Manufacture
 
 Great video for learning PCB design in KiCAD(everything you will need if you want to modify and manufacture the PCB!): [link](https://www.youtube.com/watch?v=aVUqaB0IMh4&list=PLXSyc11qLa1b9VA7nw8-DiLRXVhZ2iUN2&index=4)
