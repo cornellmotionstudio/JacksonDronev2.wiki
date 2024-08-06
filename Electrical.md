@@ -114,7 +114,7 @@ Don't forget to do a [Connection Check](https://www.expresslrs.org/quick-start/b
 
 ## Program RadioMaster pocket to control drone
 
-__Step 1:__ Install the Raspberry Pi Pico environment
+### Step 1: Install the Raspberry Pi Pico environment
 * See 
 
 # "Mother Board" Development and Manufacture
