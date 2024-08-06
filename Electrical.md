@@ -120,8 +120,10 @@ The PCB was developed in KiCAD, and the EDA project files are located [here](htt
 
 `Please make the PCB purple because it is cool. (no I was joking)`
 
+## Program RadioMaster pocket to control drone
 
-
+__Step 1:__ Install the Raspberry Pi Pico environment
+* See 
 
 
 
