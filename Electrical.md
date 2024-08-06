@@ -112,6 +112,11 @@ Use the [Traditional Binding method](https://www.expresslrs.org/quick-start/bind
 
 Don't forget to do a [Connection Check](https://www.expresslrs.org/quick-start/binding/#connection-check).
 
+## Program RadioMaster pocket to control drone
+
+__Step 1:__ Install the Raspberry Pi Pico environment
+* See 
+
 # "Mother Board" Development and Manufacture
 
 Great video for learning PCB design in KiCAD(everything you will need if you want to modify and manufacture the PCB!): [link](https://www.youtube.com/watch?v=aVUqaB0IMh4&list=PLXSyc11qLa1b9VA7nw8-DiLRXVhZ2iUN2&index=4)
@@ -120,10 +125,6 @@ The PCB was developed in KiCAD, and the EDA project files are located [here](htt
 
 `Please make the PCB purple because it is cool. (no I was joking)`
 
-## Program RadioMaster pocket to control drone
-
-__Step 1:__ Install the Raspberry Pi Pico environment
-* See 
 
 
 
