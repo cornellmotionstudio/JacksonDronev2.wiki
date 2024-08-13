@@ -64,6 +64,7 @@ It is a little bit tricky to connect the two. But at the end of the day, you are
 
 
 `TEST`: Use the multimeter to check if the Pico VSYS across the GND pin is 3.3V.
+`TEST`: Make sure the ESC battery wires are connected to the correct terminal because if they are reversed connecting the battery will fry the ESC. 
 
 
 # 3. Connect ESC with the Motors
