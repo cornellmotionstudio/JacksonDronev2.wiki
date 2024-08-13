@@ -7,9 +7,10 @@ Its software provides convenient APIs for several onboard peripherals, such as t
 
 This Wiki page will be the main gateway for folks to learn how its software, hardware, and electrical systems work. But more importantly, how to build it yourself from scratch.
 
-# Contents (Read Order)
+# Contents (Read order to build drone)
 
-1. [The Frame](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/The-Frame)The 3D Printable Frame (CAD, STL)
+1. [The Frame](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/The-Frame) The 3D Printable Frame (CAD, STL)
 2. [Electrical](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Electrical) Electrical System / Parts / Connection
-3. [Software](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
+3. [RC and Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Control-&-Connections) 
+4. [Software](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
 
