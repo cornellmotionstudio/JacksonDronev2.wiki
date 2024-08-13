@@ -60,6 +60,9 @@ It is a little bit tricky to connect the two. But at the end of the day, you are
 
 1. Pick the JST connector that came with the ESC, and be extra careful with how the wires are connected. Connect the JST to the ESC and solder the other end onto the motherboard.
 
+<img width="280" alt="image" src="https://github.com/user-attachments/assets/0f00c96a-d330-4ce1-89a3-44cc83c247ca">
+
+
 `TEST`: Use the multimeter to check if the Pico VSYS across the GND pin is 3.3V.
 
 
