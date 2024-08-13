@@ -86,7 +86,7 @@ It is worth mentioning the direction of the propellers; the above shows one vali
 
 2. After ensuring the motors are spinning in the right direction, install the propellers.
 
-> For instructions on how to control the drone via radio controller, **see [RC & Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Control-&-Connections)**.
+For instructions on how to control the drone via radio controller, **see [RC & Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Control-&-Connections)**.
 
 # "Mother Board" Development and Manufacture
 
