@@ -14,3 +14,6 @@ This Wiki page will be the main gateway for folks to learn how its software, har
 3. [Radio Control and Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Radio-Control-&-Connections) Receiver / Transmitter / Radio Control
 4. [Software](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
 
+# For next REV
+
+[Potential improvements and modifications](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Next-Revision)
