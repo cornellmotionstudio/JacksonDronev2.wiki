@@ -86,6 +86,10 @@ It is worth mentioning the direction of the propellers; the above shows one vali
 
 2. After ensuring the motors are spinning in the right direction, install the propellers.
 
+
+> [!NOTE]
+> For instructions on how to control the drone via radio controller, see [RC & Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Control-&-Connections).
+
 # "Mother Board" Development and Manufacture
 
 Great video for learning PCB design in KiCAD(everything you will need if you want to modify and manufacture the PCB!): [link](https://www.youtube.com/watch?v=aVUqaB0IMh4&list=PLXSyc11qLa1b9VA7nw8-DiLRXVhZ2iUN2&index=4)
