@@ -1,4 +1,4 @@
-# 4. Connect the RC controller with the Receiver
+# Connect the RC controller with the Receiver
 
 Refer to the "Traditional Binding" Section in this ExpressLRS guide: [https://www.expresslrs.org/quick-start/binding](https://www.expresslrs.org/quick-start/binding)
  
