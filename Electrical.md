@@ -39,6 +39,12 @@ This is a relatively simple PCB; its main purpose is to connect the Pico with ot
 
 2. Solder the Radio Receiver; be careful with RX and TX. 
 
+<img width="284" alt="image" src="https://github.com/user-attachments/assets/6d5dbb13-ef2f-4eda-b79c-28d28418c671">
+
+`TEST`: Are the receiver wires connected properly to the other parts? Test the grounds between the receiver, pico, and IMU.
+
+<img width="281" alt="image" src="https://github.com/user-attachments/assets/bbe19e75-f208-4bb8-9365-ee11c84e621f">
+
 `TEST`: Does the Radio Receiver blink when the system is powered?
 
 # 2. Connect the ESC with the "Mother Board"
