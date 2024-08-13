@@ -45,8 +45,16 @@ Don't forget to do a [Connection Check](https://www.expresslrs.org/quick-start/b
 
 ## Program RadioMaster pocket to control drone
 
+Jackson controls are built upon the Raspberry Pi Pico, which is the same microcontroller used in ECE 4760 (Digital Systems Design Using Microntrollers).  Prof. Hunter Adams [website](https://vanhunteradams.com/) and [the course](https://ece4760.github.io/) website are good source of information on this topic. Relevant links are copied here.
+
 ### Step 1: Install the Raspberry Pi Pico environment
-* Follow this [guide](https://vanhunteradams.com/Pico/Setup/PicoSetupMac.html) step-by-step 
+
+* [Guide for Windows](https://vanhunteradams.com/Pico/Setup/PicoSetup.html)
+* [Guide for Mac](https://vanhunteradams.com/Pico/Setup/PicoSetupMac.html)
 > [!WARNING]   
 > When you get to **step 2** of installing the toolchain, replace `arm-none-eabi-gcc` with `gcc-arm-embedded`
+
+Both guides are based on the [Getting started with Raspberry Pi Pico for C/C++ development guide](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf).
+
+
 ### Step 3: Program the Pico
