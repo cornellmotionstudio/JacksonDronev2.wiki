@@ -31,6 +31,8 @@ This is a relatively simple PCB; its main purpose is to connect the Pico with ot
 
 1. Solder the Female Pinhead to where the Pico(20 Pin) and the IMU(10 Pin) will be(Making the Pico and the IMU swappable makes life easier). And plug the Pico and the IMU into place.
 
+<img width="286" alt="image" src="https://github.com/user-attachments/assets/c69f4832-a14c-4802-bbb0-d04a2c5bf592">
+
 `TEST`: Can you print the IMU data in the serial print? Does that make sense?
 
 2. Solder the Radio Receiver; be careful with RX and TX. 
