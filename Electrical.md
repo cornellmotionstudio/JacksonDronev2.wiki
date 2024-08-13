@@ -86,59 +86,6 @@ It is worth mentioning the direction of the propellers; the above shows one vali
 
 2. After ensuring the motors are spinning in the right direction, install the propellers.
 
-# 4. Connect the RC controller with the Receiver
-
-Refer to the "Traditional Binding" Section in this ExpressLRS guide: [https://www.expresslrs.org/quick-start/binding](https://www.expresslrs.org/quick-start/binding)
- 
-## Bind Transmitter (radio controller) to Receiver (Drone)
-
-TX = transmitter
-
-RC = radio controller
-
-> [!NOTE]  
-> Dylan has a pre-programmed flight controller called **BetaFlight**. Jackson has a **custom flight controller** (it does NOT have BetaFlight or INav). Thus Jackson does not support BetaFlightConfiguration. 
-
-__Step 0__
-Uninstall all binding related software (Edge TX Buddy, ExpressLRS Config, Betaflight Config etc) if you tried to do this before and it didn't work.
-
-__Step 1__ :  Install Required Software
-* [EdgeTX Buddy](https://buddy.edgetx.org/)
-To update the radio to the latest version of EdgeTX, the operating system on our radios
-* [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases)
-To update the ELRS transmitter and receiver to the latest version of the ELRS protocol
-
-__Step 2__: TX Software
-
-Step 2.1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plug in the USB-C cable into the top port.
-
-Step 2.2: Select the latest firmware version and then under the radio model, select **RadioMaster Pocket**. Press the Flash via USB button to start the updating process. 
-
-> [!NOTE]   
-> Check which firmware version is in your TX and write down for [compatibility check](https://www.expresslrs.org/quick-start/binding/#compatibility-check). How to check [TX firmware](https://www.expresslrs.org/quick-start/transmitters/firmware-version/) and [Receiver firmware](https://www.expresslrs.org/quick-start/receivers/firmware-version/) version.
-
-Step 2.3: After the process is complete, unplug the radio from the computer.
-
-[For more details, check out this guide](https://oscarliang.com/flash-edgetx/#How-to-Update-EdgeTX)
-
-__Step 3__: RC Software
-
-Follow instructions [from here](https://www.expresslrs.org/quick-start/receivers/firmware-version/#receiver-firmware-version) to check Receiver version and update if necessary.
-
-__Step 4__: Binding Transmitter and Receiver
-
-Use the [Traditional Binding method](https://www.expresslrs.org/quick-start/binding/#traditional-binding) to connect your drone (receiver) with your controller (transmitter). 
-
-Don't forget to do a [Connection Check](https://www.expresslrs.org/quick-start/binding/#connection-check).
-
-## Program RadioMaster pocket to control drone
-
-### Step 1: Install the Raspberry Pi Pico environment
-* Follow this [guide](https://vanhunteradams.com/Pico/Setup/PicoSetupMac.html) step-by-step 
-> [!WARNING]   
-> When you get to **step 2** of installing the toolchain, replace `arm-none-eabi-gcc` with `gcc-arm-embedded`
-### Step 3: Program the Pico
-
 # "Mother Board" Development and Manufacture
 
 Great video for learning PCB design in KiCAD(everything you will need if you want to modify and manufacture the PCB!): [link](https://www.youtube.com/watch?v=aVUqaB0IMh4&list=PLXSyc11qLa1b9VA7nw8-DiLRXVhZ2iUN2&index=4)
