@@ -89,6 +89,31 @@ Follow the instructions to install: ARM GCC compiler, CMake, Visual Studio Code,
 > When you get to **step 2** of installing the toolchain, replace `arm-none-eabi-gcc` with `gcc-arm-embedded`
 
 
+### Step 3: Run the Jackson drone code
 
+* Clone the repository
+```
+git clone https://github.com/MotionStudioCornell/JacksonDrone.git
+```
+* From the **Developer Command Prompt**
+```
+cd JacksonDrone && cd software
+# build directory
+mkdir build
+# Change to the build directory
+cd build
+# set pico-sdk path
+setx PICO_SDK_PATH "..\..\..\pico-sdk"
+# Run CMake
+cmake -G "NMake Makefiles" -DPICO_BOARD=pico_w ..
+# compile
+nmake
+```
 
-### Step 3: Program the Pico
+* Files should appear inside build, the main one will be `P3.uf2`
+
+* While holding down the BOOTSEL button, plug the Pico into a USB port. The Pico will appear as a mass storage device in your file navigator.
+
+* Drag-and-drop C:\Users\<username>\Pico\JacksonDrone\software\build\P3.uf2` to the Pico, as you would if you were moving a file to a flash drive.
+
+* The Pico will automatically reboot, and start running the code
