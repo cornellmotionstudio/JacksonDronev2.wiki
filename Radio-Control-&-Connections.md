@@ -49,6 +49,8 @@ Jackson controls are built upon the Raspberry Pi Pico, which is the same microco
 
 ### Step 1: Install the Raspberry Pi Pico environment
 
+Both guides are based on the [Getting started with Raspberry Pi Pico for C/C++ development guide](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf).
+
 * [Guide for Windows](https://vanhunteradams.com/Pico/Setup/PicoSetup.html)
 
 Follow the instructions to install:
@@ -62,21 +64,39 @@ Follow the instructions to install:
 
  * Python 3 (latest stable version)
 
-After cloning (installing) the pico-examples and pico-sdk, be sure to set the PICO_SDK_PATH from the **Developer Command Prompt** (cmake will later throw an error if you do it through Power Shell):
-> C:\Users\<name>\Pico > setx PICO_SDK_PATH "..\..\pico-sdk"
+ * From the Windows PowerShell:
+   * Install the SDK
+   ```
+   C:\Users\<username>\Pico> git clone -b master https://github.com/raspberrypi/pico-sdk.git
+   C:\Users\<username>\Pico> cd pico-sdk
+   C:\Users\<username>\Pico\pico-sdk> git submodule update --init
+   C:\Users\<username>\Pico\pico-sdk> cd ..
+   ```
+ 
+   * Install Examples
+   ```
+   C:\Users\<username>\Pico> git clone -b master https://github.com/raspberrypi/pico-examples.git
+   ```
+ * From the **Developer Command Prompt**, set PICO_SDK_PATH  (cmake will later throw an error if you do it through Power Shell):
+```
+C:\Users\<username>\Pico > setx PICO_SDK_PATH "..\..\pico-sdk"
+```
+  Close and reopen the **Developer Command Prompt**.
 
-Close and reopen, and from the **Developer Command Prompt** build your code, e.g.:
-> C:\Users\<name>\Pico> cd pico-examples
-> C:\Users\<name>\Pico\pico-examples> mkdir build
-> C:\Users\<name>\Pico\pico-examples> cd build
-> C:\Users\<name>\Pico\pico-examples\build> cmake -G "NMake Makefiles" -DPICO_BOARD=pico_w ..
-> C:\Users\<name>\Pico\pico-examples\build> nmake
+ * Build your code, from the **Developer Command Prompt**
+```
+ C:\Users\<username>\Pico> cd pico-examples
+ C:\Users\<username>\Pico\pico-examples> mkdir build
+ C:\Users\<username>\Pico\pico-examples> cd build
+ C:\Users\<username>\Pico\pico-examples\build> cmake -G "NMake Makefiles" -DPICO_BOARD=pico_w ..
+ C:\Users\<username>\Pico\pico-examples\build> nmake
+```
 
 * [Guide for Mac](https://vanhunteradams.com/Pico/Setup/PicoSetupMac.html)
 > [!WARNING]   
 > When you get to **step 2** of installing the toolchain, replace `arm-none-eabi-gcc` with `gcc-arm-embedded`
 
-Both guides are based on the [Getting started with Raspberry Pi Pico for C/C++ development guide](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf).
+
 
 
 ### Step 3: Program the Pico
