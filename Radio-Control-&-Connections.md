@@ -77,13 +77,14 @@ Follow the instructions to install:
    ```
    C:\Users\<username>\Pico> git clone -b master https://github.com/raspberrypi/pico-examples.git
    ```
- * From the **Developer Command Prompt**, set PICO_SDK_PATH  (cmake will later throw an error if you do it through Power Shell):
+ * From the **Developer Command Prompt**
+   * Set PICO_SDK_PATH  (cmake will later throw an error if you do it through Power Shell):
 ```
 C:\Users\<username>\Pico > setx PICO_SDK_PATH "..\..\pico-sdk"
 ```
-  Close and reopen the **Developer Command Prompt**.
+   * Close and reopen the **Developer Command Prompt**.
 
- * Build your code, from the **Developer Command Prompt**
+   * Build your code
 ```
  C:\Users\<username>\Pico> cd pico-examples
  C:\Users\<username>\Pico\pico-examples> mkdir build
