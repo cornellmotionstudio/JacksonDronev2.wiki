@@ -79,19 +79,19 @@ Follow the instructions to install:
    ```
  * From the **Developer Command Prompt**
    * Set PICO_SDK_PATH  (cmake will later throw an error if you do it through Power Shell):
-```
-C:\Users\<username>\Pico > setx PICO_SDK_PATH "..\..\pico-sdk"
-```
+   ```
+   C:\Users\<username>\Pico > setx PICO_SDK_PATH "..\..\pico-sdk"
+   ```
    * Close and reopen the **Developer Command Prompt**.
 
    * Build your code
-```
- C:\Users\<username>\Pico> cd pico-examples
- C:\Users\<username>\Pico\pico-examples> mkdir build
- C:\Users\<username>\Pico\pico-examples> cd build
- C:\Users\<username>\Pico\pico-examples\build> cmake -G "NMake Makefiles" -DPICO_BOARD=pico_w ..
- C:\Users\<username>\Pico\pico-examples\build> nmake
-```
+   ```
+    C:\Users\<username>\Pico> cd pico-examples
+    C:\Users\<username>\Pico\pico-examples> mkdir build
+    C:\Users\<username>\Pico\pico-examples> cd build
+    C:\Users\<username>\Pico\pico-examples\build> cmake -G "NMake Makefiles" -DPICO_BOARD=pico_w ..
+    C:\Users\<username>\Pico\pico-examples\build> nmake
+   ```
 
 * [Guide for Mac](https://vanhunteradams.com/Pico/Setup/PicoSetupMac.html)
 > [!WARNING]   
