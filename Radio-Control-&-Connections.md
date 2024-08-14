@@ -53,9 +53,13 @@ Jackson controls are built upon the Raspberry Pi Pico, which is the same microco
 
 Follow the instructions to install:
 ** ARM GCC compiler
+
 ** CMake
+
 ** Visual Studio Code
+
 ** Build Tools for Visual Studio 2022 (or latest stable version)
+
 ** Python 3 (latest stable version)
 
 After cloning (installing) the pico-examples and pico-sdk, be sure to set the PICO_SDK_PATH from the **Developer Command Prompt** (cmake will later throw an error if you do it through Power Shell):
