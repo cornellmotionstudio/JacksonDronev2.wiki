@@ -105,7 +105,7 @@ cd build
 # set pico-sdk path
 setx PICO_SDK_PATH "..\..\..\pico-sdk"
 # Run CMake
-cmake -G "NMake Makefiles" -DPICO_BOARD=pico_w ..
+cmake ../src -G "NMake Makefiles" -DPICO_BOARD=pico_w  
 # compile
 nmake
 ```
