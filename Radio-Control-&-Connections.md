@@ -53,16 +53,7 @@ Both guides are based on the [Getting started with Raspberry Pi Pico for C/C++ d
 
 * [Guide for Windows](https://vanhunteradams.com/Pico/Setup/PicoSetup.html)
 
-Follow the instructions to install:
- * ARM GCC compiler
-
- * CMake
-
- * Visual Studio Code
-
- * Build Tools for Visual Studio 2022 (or latest stable version)
-
- * Python 3 (latest stable version)
+Follow the instructions to install: ARM GCC compiler, CMake, Visual Studio Code, Build Tools for Visual Studio 2022 (or latest stable version), Python 3 (latest stable version).
 
  * From the Windows PowerShell:
    * Install the SDK
