@@ -43,7 +43,7 @@ Use the [Traditional Binding method](https://www.expresslrs.org/quick-start/bind
 
 Don't forget to do a [Connection Check](https://www.expresslrs.org/quick-start/binding/#connection-check).
 
-## Program RadioMaster pocket to control drone
+## Program RadioMaster to control drone
 
 Jackson controls are built upon the Raspberry Pi Pico, which is the same microcontroller used in ECE 4760 (Digital Systems Design Using Microntrollers).  Prof. Hunter Adams [website](https://vanhunteradams.com/) and [the course](https://ece4760.github.io/) website are good source of information on this topic. Relevant links are copied here.
 
