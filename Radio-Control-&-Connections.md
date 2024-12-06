@@ -26,7 +26,7 @@ Step 2.1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaste
 
 Step 2.2: Select the latest firmware version and then under the radio model, select **RadioMaster Boxer/RadioMaster Pocket**. Press the Flash via USB button to start the updating process. 
 
-*If your computer does not detect your RadioMaster, refer to this [instruction](https://manual.edgetx.org/installing-and-updating-edgetx/having-trouble-updating) and download [ImpulseRC Driver Fixer Tool](https://impulserc.com/pages/downloads).
+*If your Windows computer does not detect your RadioMaster, refer to this [instruction](https://manual.edgetx.org/installing-and-updating-edgetx/having-trouble-updating) and download [ImpulseRC Driver Fixer Tool](https://impulserc.com/pages/downloads).
 
 > [!NOTE]   
 > Check which firmware version is in your TX and write down for [compatibility check](https://www.expresslrs.org/quick-start/binding/#compatibility-check). How to check [TX firmware](https://www.expresslrs.org/quick-start/transmitters/firmware-version/) and [Receiver firmware](https://www.expresslrs.org/quick-start/receivers/firmware-version/) version.
