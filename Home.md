@@ -11,7 +11,7 @@ This Wiki page will be the main gateway for folks to learn how its software, har
 
 1. [Electrical](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Electrical) Electrical System / Parts / Connection
 2. [Radio Control and Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Radio-Control-&-Connections) Receiver / Transmitter / Radio Control
-3. [Setting Up C/C++ Environment for Pico Programming](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Setting-C-C---Environment-for-Pico-Programming)
+3. [Setting Up C/C++ Environment for Pico Programming](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Setting-C-Environment-for-Pico-Programming)
 4. [Software](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
 
 # For next REV
