@@ -9,10 +9,9 @@ This Wiki page will be the main gateway for folks to learn how its software, har
 
 # Contents (Read order to build drone)
 
-1. [The Frame](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/The-Frame) The 3D Printable Frame (CAD, STL)
-2. [Electrical](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Electrical) Electrical System / Parts / Connection
-3. [Radio Control and Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Radio-Control-&-Connections) Receiver / Transmitter / Radio Control
-4. [Software](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
+1. [Electrical](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Electrical) Electrical System / Parts / Connection
+2. [Radio Control and Connections](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Radio-Control-&-Connections) Receiver / Transmitter / Radio Control
+3. [Software](https://github.com/cornellmotionstudio/JacksonDronev2/wiki/Software) API / Demo Codes / System Design / and Examples
 
 # For next REV
 
