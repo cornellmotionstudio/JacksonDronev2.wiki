@@ -9,16 +9,16 @@
 ![image](https://github.com/user-attachments/assets/48e673ea-3cd4-4f18-a8d1-475764974152)
 
 3. Follow Chapter 4 [instruction by Raspberry Pi](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf) to test "blink" project.
-- 3.1: In the VS Code left sidebar, select the Rasbperry Pi Pico icon.
-- 3.2: Select **New Project from Examples**
-- 3.3: In the Name field, select the blink example.
-- 3.4: Choose the board type that matches your device. This is written on your Pico board(e.g. Pico W)
-- 3.5: Select **Create** to create the project. This might take a few minutes to download the SDK and the toolchain. VS Code will ask you whether you trust the authors because Pico extension automatically generated the .vscode directory for you. Select **yes**.
-- 3.6: If CMake Tools Extension Notification appears, please ignore and close them.
-- 3.7: On the left Explorer sidebar(Reading Glasses icon), click blink.c
-- 3.8: Click Compile Project.
-- 3.9: Hold down the BOOSTEL button on your Pico device while plugging it into your development device(computer).
-- 3.9: Click Run Project. If your device LED is blinking twice every second, you have successfully ran the project.
+1. In the VS Code left sidebar, select the Rasbperry Pi Pico icon.
+1. Select **New Project from Examples**
+1. In the Name field, select the blink example.
+1. - 3.4: Choose the board type that matches your device. This is written on your Pico board(e.g. Pico W)
+1. - 3.5: Select **Create** to create the project. This might take a few minutes to download the SDK and the toolchain. VS Code will ask you whether you trust the authors because Pico extension automatically generated the .vscode directory for you. Select **yes**.
+1. - 3.6: If CMake Tools Extension Notification appears, please ignore and close them.
+1. - 3.7: On the left Explorer sidebar(Reading Glasses icon), click blink.c
+1. - 3.8: Click Compile Project.
+1. - 3.9: Hold down the BOOSTEL button on your Pico device while plugging it into your development device(computer).
+1. - 3.9: Click Run Project. If your device LED is blinking twice every second, you have successfully ran the project.
 
 
 ## Troubleshooting
