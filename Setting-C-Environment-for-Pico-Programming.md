@@ -5,8 +5,8 @@
 > * Mac(Run the following Command: **$ xcode-select --install**)
 
 -  2.2: Installing the Extension
-* In the VS Code left sidebar, click fourth icon(four squares with top right square tilted), and search and install Raspberry Pi Pico.
-![image](https://github.com/user-attachments/assets/48e673ea-3cd4-4f18-a8d1-475764974152)
+> * In the VS Code left sidebar, click fourth icon(four squares with top right square tilted), and search and install Raspberry Pi Pico.
+> ![image](https://github.com/user-attachments/assets/48e673ea-3cd4-4f18-a8d1-475764974152)
 
 3. Follow Chapter 4 [instruction by Raspberry Pi](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf) to test "blink" project.
 - 3.1: In the VS Code left sidebar, select the Raspberry Pi Pico icon.
