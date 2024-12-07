@@ -9,11 +9,11 @@
 ![image](https://github.com/user-attachments/assets/48e673ea-3cd4-4f18-a8d1-475764974152)
 
 3. Follow Chapter 4 [instruction by Raspberry Pi](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf) to test "blink" project.
-- 3.1: In the VS Code left sidebar, select the Rasbperry Pi Pico icon.
+- 3.1: In the VS Code left sidebar, select the Raspberry Pi Pico icon.
 
-- 3.2:Select **New Project from Examples**
+- 3.2: Select **New Project from Examples**
 
-- 3.3:In the Name field, select the blink example.
+- 3.3: In the Name field, select the blink example.
 
 - 3.4: Choose the board type that matches your device. This is written on your Pico board(e.g. Pico W)
 
@@ -33,4 +33,7 @@
 ## Troubleshooting
 You might run into an error when you press "Run Project." This is because the computer does not detect Pico.
 
-If you run into this error, install [Zadig](https://zadig.akeo.ie/). Select your Pico device(e.g. "RP2 Boot" or "RP2040") from the dropdown box. Choose "WinUSB" as the driver. Click "Install Driver." Retry running the program; if you see LED blinking on your Pico, you are done setting up!
+1. If you run into this error, install [Zadig](https://zadig.akeo.ie/). 
+2. Select your Pico device(e.g. "RP2 Boot" or "RP2040") from the dropdown box. 
+3. Choose "WinUSB" as the driver. Click "Install Driver." Retry running the program
+4. If you see LED blinking on your Pico, you are done setting up!
