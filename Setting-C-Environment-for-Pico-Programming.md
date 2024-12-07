@@ -1,5 +1,8 @@
 1. Install [Visual Studio Code](https://code.visualstudio.com/)
 2. Follow the Chapter 3 of [instruction by Raspberry Pi](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf)
+-  2.1
+-  2.2
+-  2.3
 3. Follow Chapter 4 [instruction by Raspberry Pi](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf) to test "blink" project. If you see LED blinking on your Pico, you are done setting up!
 
 
