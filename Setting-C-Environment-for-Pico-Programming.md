@@ -1,8 +1,8 @@
 1. Install [Visual Studio Code](https://code.visualstudio.com/)
 2. Follow the Chapter 3 of [instruction by Raspberry Pi](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf)
 -  2.1: Installing Dependencies: 
-* Windows(No action needed)
-* Mac(Run the following Command: $ xcode-select --install)
+> * Windows(No action needed)
+> * Mac(Run the following Command: **$ xcode-select --install**)
 
 -  2.2: Installing the Extension
 * In the VS Code left sidebar, click fourth icon(four squares with top right square tilted), and search and install Raspberry Pi Pico.
