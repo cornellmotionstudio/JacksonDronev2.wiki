@@ -16,6 +16,8 @@
 - 3.3: In the Name field, select the blink example.
 
 - 3.4: Choose the board type that matches your device. This is written on your Pico board(e.g. Pico W)
+> ![image](https://github.com/user-attachments/assets/722d9a45-93b4-40d6-935c-d83f099e5532)
+
 
 - 3.5: Select **Create** to create the project. This might take a few minutes to download the SDK and the toolchain. VS Code will ask you whether you trust the authors because Pico extension automatically generated the .vscode directory for you. Select **yes**.
 
