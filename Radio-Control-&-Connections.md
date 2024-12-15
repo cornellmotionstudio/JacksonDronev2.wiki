@@ -90,6 +90,7 @@ Follow the instructions to install: ARM GCC compiler, CMake, Visual Studio Code,
 > [!WARNING]   
 > When you get to **step 2** of installing the toolchain, replace `arm-none-eabi-gcc` with `gcc-arm-embedded`
 
+### Step 2: Test Raspberry Pi with blink code
 
 ### Step 3: Run the Jackson drone code
 
